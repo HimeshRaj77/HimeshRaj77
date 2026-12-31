@@ -1,6 +1,6 @@
 <p>
 <a href="https://himesh.orangerock-lab.shop/">
-  <img src="assets/hero.svg" width="100%" alt="ASCII portrait of Himesh Raj beside his name and role: Applied AI Engineer, Indore, India.">
+  <img src="assets/hero.svg" width="100%" alt="Scattered characters sort themselves into the name Himesh Raj. Applied AI Engineer, AI/ML intern at Aelyx, Indore, India.">
 </a>
 </p>
 
