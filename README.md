@@ -1,9 +1,6 @@
 <p>
 <a href="https://himesh.orangerock-lab.shop/">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.jpg">
-    <img src="assets/hero.webp" width="100%" alt="Himesh Raj, Applied AI Engineer. Fine copper and green threads ripple behind the name.">
-  </picture>
+  <img src="assets/hero.svg" width="100%" alt="ASCII portrait of Himesh Raj beside his name and role: Applied AI Engineer, Indore, India.">
 </a>
 </p>
 
@@ -19,22 +16,17 @@ AI/ML intern at Aelyx in Indore, India. Final-year computer science student at I
 
 <br>
 
-**How to read this page:** the threads take a different shape for each project, and each shape shows how that project works.
+**How to read this page:** every drawing below is plain text, and each one acts out how the project works. Follow the amber.
 
 <br>
 
 <p>
 <a href="https://himesh.orangerock-lab.shop/projects/manufacturing-erp">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/erp.jpg">
-    <img src="assets/erp.webp" width="100%" alt="Manufacturing ERP. One drop sends out clean rings.">
-  </picture>
+  <img src="assets/erp.svg" width="100%" alt="ASCII factory line. Batch B-117 passes quality check and stock goes from 0 to 1. A retry of the same batch is turned away as already counted.">
 </a>
 </p>
 
-*One drop, one set of rings: a batch enters stock once, even if the request is retried.*
-
-I led two developers on a paint manufacturer's ERP that follows every batch from raw material to dispatch.
+I led two developers on a paint manufacturer's ERP that follows every batch from raw material to dispatch, and counts it once.
 
 <details>
 <summary><b>How it works</b></summary>
@@ -52,14 +44,9 @@ I led two developers on a paint manufacturer's ERP that follows every batch from
 
 <p>
 <a href="https://himesh.orangerock-lab.shop/projects/loan-verification">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/loan.jpg">
-    <img src="assets/loan.webp" width="100%" alt="Loan verification. Threads are turbulent on one side of a straight wire and still on the other.">
-  </picture>
+  <img src="assets/loan.svg" width="100%" alt="ASCII wall between what an applicant says and what underwriting uses. Two of four figures are accepted by a reviewer and pass through.">
 </a>
 </p>
-
-*Turbulent on one side of the wire, still on the other: unreviewed figures never cross into underwriting.*
 
 I kept applicant figures out of underwriting until a reviewer approved them.
 
@@ -79,16 +66,11 @@ I kept applicant figures out of underwriting until a reviewer approved them.
 
 <p>
 <a href="https://himesh.orangerock-lab.shop/projects/real-time-speech">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/speech.jpg">
-    <img src="assets/speech.webp" width="100%" alt="Real-time speech. A pulse and its echo close in until they are one.">
-  </picture>
+  <img src="assets/speech.svg" width="100%" alt="ASCII waveform heard three times as the transcript grows. Six seconds of audio are processed, three are billed.">
 </a>
 </p>
 
-*A pulse and its echo become one: audio the model processes twice is billed once.*
-
-I built the recording platform for Lisan ud-Dawat, a low-resource language, then worked on the models and live transcription that followed.
+I built the recording platform for Lisan ud-Dawat, a low-resource language, then worked on the models and live transcription that followed. Audio the model hears twice is billed once.
 
 <details>
 <summary><b>How it works</b></summary>
@@ -107,13 +89,8 @@ I built the recording platform for Lisan ud-Dawat, a low-resource language, then
 <br>
 
 <p>
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/sentinel.jpg">
-  <img src="assets/sentinel.webp" width="100%" alt="Sentinel. A restless surface goes still as it is pinned at evenly spaced points.">
-</picture>
+<img src="assets/sentinel.svg" width="100%" alt="ASCII research paper being checked. One claim is matched to a quote, another is thrown out, and a p-value is recomputed.">
 </p>
-
-*A restless surface, pinned until it holds: every claim is fastened to a quote or thrown out.*
 
 I built a research-paper checker that rejects any extracted claim it can't match to a quote from the page. It was a college team project: I wrote most of the code, and my teammates wrote the documentation.
 
@@ -133,16 +110,11 @@ I built a research-paper checker that rejects any extracted claim it can't match
 
 <p>
 <a href="https://welcomeatithi.com">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/atithi.jpg">
-    <img src="assets/atithi.webp" width="100%" alt="Atithi. Separate ripples, each contained between straight wires.">
-  </picture>
+  <img src="assets/atithi.svg" width="100%" alt="Three ASCII hotels with lit windows. When hotel B asks who is staying, only its own windows answer.">
 </a>
 </p>
 
-*Ripples that stop at the wall: many hotels share one system, and each sees only its own data.*
-
-I built hotel software that runs bookings, check-in and GST invoices in one place. Freelance, from product design to backend and frontend.
+I built hotel software that runs bookings, check-in and GST invoices in one place. Many hotels share the system, and each sees only its own data. Freelance, from product design to backend and frontend.
 
 <details>
 <summary><b>How it works</b></summary>
@@ -187,13 +159,8 @@ I host live events, including TEDx "Constellation" and Swaranjali 2k26, and brin
 
 <p>
 <a href="mailto:mailforhimesh@gmail.com">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/rest.jpg">
-    <img src="assets/rest.webp" width="100%" alt="Have a system to untangle? The threads are at rest, with one lit.">
-  </picture>
+  <img src="assets/contact.svg" width="100%" alt="A tangled ASCII rope is pulled into one straight line that points to mailforhimesh@gmail.com.">
 </a>
 </p>
-
-*At rest, one thread lit: waiting for the next thing to ring it.*
 
 I'm open to engineering roles and collaboration. Write to [mailforhimesh@gmail.com](mailto:mailforhimesh@gmail.com).
